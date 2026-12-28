@@ -23,7 +23,7 @@ https://developer.furiosa.ai/latest/en/get_started/furiosa_llm.html
 ### 1-1. Furiosa RNGD 위한 실습환경 구성
 노션 문서 참고
 ```
-https://app.notion.com/p/RNGD_SSH_uv_-fff1c1324de582768e6a81605dd5418a?source=copy_link
+https://confusion-turnip-782.notion.site/_RNGD-4441c1324de5800883f8d477ff108a64?source=copy_link
 ```
 동일한 내용 저장되어 있음 : docs/RNGD_SSH_uv_init_.pdf
 
