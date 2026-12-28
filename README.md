@@ -38,7 +38,7 @@ https://app.notion.com/p/github-7141c1324de583b0a5de0110c6521d5b?source=copy_lin
 ### 2-2. github 저장소 clone
 ```bash
 cd ~
-git clone git@github.com:magpia000/gg1th_rngd_lab.git rngd_ex
+git clone git@github.com:magpia000/gcu_rngd_ex.git rngd_ex
 cd rngd_ex
 ```
 ---

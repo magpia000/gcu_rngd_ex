@@ -71,7 +71,7 @@ furiosa-smi ps
 - `02_batch_inference.py`: JSONL 질문을 묶어 추론하고 결과 저장
 - `03_sampling_experiment.py`: 프롬프트·샘플링 조건 비교
 - `prompts.jsonl`: 배치 실습 입력
-- `DAY02_결과기록_조번호.md`, `DAY02_체크리스트.md`: 제출 양식
+- `DAY02_결과기록_조번호.md`: 제출 양식
 
 ## 공식 근거
 
