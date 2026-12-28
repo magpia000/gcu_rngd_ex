@@ -119,6 +119,35 @@ watch -n 1 furiosa-smi status
 furiosa-llm version
 ```
 
+### 4-4. 다운로드한 퓨리오사 모델 목록
+
+```bash
+uv run hf cache ls --no-truncate | grep furiosa-ai
+```
+
+`--no-truncate`를 빼면 모델 이름이 `model/furiosa-ai/Q...`처럼 잘려서 표시됩니다.
+
+출력 예시 (모델명, 크기, 마지막 사용, 마지막 수정, 버전)
+
+```
+model/furiosa-ai/Qwen3-4B-FP8   6.5G  2 hours ago   2 months ago  main, v2026.4
+model/furiosa-ai/Qwen3-8B-FP8   11.3G 2 hours ago   2 months ago  main, v2026.4, v2026.5.0b3
+```
+
+모델 이름만 보려면 `-q`를 사용합니다.
+
+```bash
+uv run hf cache ls -q | grep furiosa-ai
+```
+
+모델은 `~/.cache/huggingface/hub`에 저장됩니다. 실행할 때는 앞의 `model/`을 빼고 `furiosa-ai/Qwen3-4B-FP8`처럼 씁니다.
+
+모델별 디스크 사용량은 다음으로 확인합니다.
+
+```bash
+du -sh ~/.cache/huggingface/hub/models--furiosa-ai--* | sort -hr
+```
+
 ---
 
 ## 5. 디렉터리 구조
