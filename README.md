@@ -38,8 +38,8 @@ https://app.notion.com/p/github-7141c1324de583b0a5de0110c6521d5b?source=copy_lin
 ### 2-2. github 저장소 clone
 ```bash
 cd ~
-git clone git@github.com:magpia000/gg1th_rngd_lab.git rngd-lab
-cd rngd-lab
+git clone git@github.com:magpia000/gg1th_rngd_lab.git rngd_ex
+cd rngd_ex
 ```
 ---
 
@@ -84,11 +84,11 @@ uv run python check_env.py
 
 ```
 === RNGD 실습환경 확인 ===
-사용자: std2
-홈 디렉터리: /home/std2
+사용자: root
+홈 디렉터리: /root
 Python 버전: 3.12.x
-Python 실행 경로: /home/std2/rngd-lab/.venv/bin/python
-프로젝트 위치: /home/std2/rngd-lab
+Python 실행 경로: /root/gcu_lab01/rngd_ex/.venv/bin/python
+프로젝트 위치: /root/gcu_lab01/rngd_ex
 ```
 
 `Python 실행 경로`가 프로젝트의 `.venv`를 가리키는지 확인합니다.
@@ -124,7 +124,7 @@ furiosa-llm version
 ## 5. 디렉터리 구조
 
 ```
-rngd-lab/
+rngd_ex/
 ├── README.md
 ├── pyproject.toml        # 프로젝트 의존성
 ├── uv.lock               # 의존성 잠금 파일
